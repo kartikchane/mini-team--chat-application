@@ -1,0 +1,28 @@
+{
+  "name": "mini-team-chat-application",
+  "version": "1.0.0",
+  "description": "A real-time team chat application with channels, messaging, and presence tracking",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "chat",
+    "real-time",
+    "socket.io",
+    "react",
+    "node.js",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT"
+}
